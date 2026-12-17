@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="AI Application Engineer banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="50%" stop-color="#131a33"/>
+      <stop offset="100%" stop-color="#1b1140"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#glow)"/>
+  <g fill="none" stroke="#8b93b8" stroke-opacity="0.12" stroke-width="1">
+    <path d="M0 60 H1200 M0 120 H1200 M0 180 H1200 M0 240 H1200"/>
+    <path d="M100 0 V300 M250 0 V300 M400 0 V300 M550 0 V300 M700 0 V300 M850 0 V300 M1000 0 V300 M1150 0 V300"/>
+  </g>
+  <g fill="url(#accent)">
+    <circle cx="980" cy="70" r="6"/>
+    <circle cx="1040" cy="120" r="4" opacity="0.7"/>
+    <circle cx="920" cy="150" r="3" opacity="0.6"/>
+    <circle cx="1080" cy="60" r="3" opacity="0.5"/>
+  </g>
+  <g stroke="url(#accent)" stroke-width="1.5" stroke-opacity="0.5" fill="none">
+    <path d="M980 70 L1040 120 L1080 60"/>
+    <path d="M980 70 L920 150"/>
+  </g>
+  <text x="64" y="120" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="52" font-weight="700" fill="#f8fafc">朱光辉 <tspan fill="#94a3b8" font-size="34" font-weight="500">/ Guanghui Zhu</tspan></text>
+  <text x="64" y="178" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="28" font-weight="600" fill="url(#accent)">AI 应用开发工程师 · 数据开发 / 数据治理</text>
+  <text x="64" y="222" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#cbd5e1">RAG · Agent · Text-to-SQL · LLM 微调 · 华为云数仓 (DLI / OBS / GaussDB DWS)</text>
+  <g font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="15">
+    <rect x="64" y="246" width="150" height="30" rx="15" fill="#5eead4" fill-opacity="0.12" stroke="#5eead4" stroke-opacity="0.4"/>
+    <text x="139" y="266" text-anchor="middle" fill="#5eead4">~6 年开发经验</text>
+    <rect x="226" y="246" width="150" height="30" rx="15" fill="#818cf8" fill-opacity="0.12" stroke="#818cf8" stroke-opacity="0.4"/>
+    <text x="301" y="266" text-anchor="middle" fill="#a5b4fc">近 2 年 AI 落地</text>
+    <rect x="388" y="246" width="150" height="30" rx="15" fill="#f472b6" fill-opacity="0.12" stroke="#f472b6" stroke-opacity="0.4"/>
+    <text x="463" y="266" text-anchor="middle" fill="#f9a8d4">SQL / Python</text>
+  </g>
+</svg>
